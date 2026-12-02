@@ -50,6 +50,8 @@
     
       <link rel="stylesheet" href="../../stylesheets/tutorial-navigation.css">
     
+      <link rel="stylesheet" href="../../stylesheets/pricing.css">
+    
     <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
@@ -3166,15 +3168,7 @@
   <h1>pricing</h1>
 
 <p>One-time payment access.</p>
-<div style="
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 340px));
-  grid-auto-rows: 1fr;
-  gap: 48px;
-  justify-content: center;
-  align-items: stretch;
-  margin: 40px auto;
-">
+<div class="pricing-grid">
 
 <div style="
   box-sizing: border-box;
@@ -3195,7 +3189,7 @@
   <img src="/archives/logo.png" alt="Quantpylib" style="width: 100%; height: 160px; object-fit: contain; border-radius: 12px; margin-bottom: 16px;" />
 
   <div style="font-size: 22px; font-weight: 700; color: var(--md-typeset-color);">Quantpylib</div>
-  <div style="min-height: 42px; margin: 8px 0; font-size: 14px; color: #777;">Your one-stop shop for quant research and trading infrastructure</div>
+  <div style="min-height: 42px; margin: 8px 0; font-size: 14px; color: #777;">Your one-stop shop for quant research and trading infrastructure in Python. </div>
   <div style="display: flex; align-items: center; justify-content: center; min-height: 42px; margin: 8px 0; font-weight: 700;">
     <span id="quantpylib-original-price" style="font-size: 20px; color: #888; text-decoration: line-through;">US$420</span>
     <span id="quantpylib-offer-price" style="margin-left: 8px; color: #ff5252; font-size: 28px;">US$294</span>
@@ -3281,10 +3275,61 @@
 
 </div>
 
+<div style="
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  width: 100%;
+  max-width: 340px;
+  margin: 0;
+  padding: 20px;
+  text-align: center;
+  border: 1px solid #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+">
+
+  <img src="/archives/logo.png" alt="Quantcplib" style="width: 100%; height: 160px; object-fit: contain; border-radius: 12px; margin-bottom: 16px;" />
+
+  <div style="font-size: 22px; font-weight: 700; color: var(--md-typeset-color);">Quantcplib</div>
+  <div style="min-height: 42px; margin: 8px 0; font-size: 14px; color: #777;">Low latency C++ infrastructure for quant workflows.</div>
+  <div style="display: flex; align-items: center; justify-content: center; min-height: 42px; margin: 8px 0; font-weight: 700;">
+    <span style="font-size: 28px; color: var(--md-typeset-color);">US$980</span>
+  </div>
+  <div aria-hidden="true" style="min-height: 42px; margin: 4px 0;"></div>
+
+  <a id="quantcplib-buy" href="https://buy.stripe.com/3cI9AUb1gf0H8Iu3XKe7m0k" target="_blank" rel="noopener" style="
+    display: inline-block;
+    align-self: center;
+    margin-top: 12px;
+    background-color: #0a66ff;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 12px 32px;
+    border-radius: 8px;
+    text-decoration: none;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
+  ">Buy</a>
+
+  <div style="margin-top: 18px; font-size: 13px; color: #888;">Supported payment methods:</div>
+  <div style="margin-top: 8px;">
+    <img src="https://img.icons8.com/color/32/mastercard-logo.png" style="margin: 0 4px;" />
+    <img src="https://img.icons8.com/color/32/visa.png" style="margin: 0 4px;" />
+    <img src="https://img.icons8.com/color/32/google-pay-india.png" style="margin: 0 4px;" />
+  </div>
+
+</div>
+
 </div>
 
 <p><i>
 Note that QuantTerminal is in beta and priced as-such - we will increase pricing as we continue rollout.
+</i></p>
+<p><i>
+Note that Substack subscribers are eligible for discounts, see <a href="https://www.research.hangukquant.com/p/coming-soon">here</a>. Quantcplib has NO documentation.
 </i></p>
 
 

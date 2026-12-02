@@ -1,0 +1,15 @@
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 340px));
+  grid-auto-rows: 1fr;
+  gap: 24px;
+  justify-content: center;
+  align-items: stretch;
+  margin: 40px auto;
+}
+
+@media screen and (min-width: 60em) {
+  .pricing-grid {
+    grid-template-columns: repeat(3, minmax(0, 340px));
+  }
+}
